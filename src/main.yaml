@@ -1,0 +1,78 @@
+$schema: Dialog
+
+对话:
+  标题: 课前引入
+
+
+  大纲列表:
+    - 标题: 学习目标
+      等级: 1
+
+    - 标题: 课程大纲
+      等级: 1
+
+
+  人物列表:
+    - 姓名: 小哈哥
+      地址: https://static.cleword.cn/uploads/89ffb262/NtNJeMISPZew1RGXnnqu9.png
+      
+    - 姓名: 我
+      方向: right
+      地址: https://static.cleword.cn/uploads/89ffb262/i8vbjVPaDFzQ6nGIwm8yG.png
+
+
+  内容:
+
+    - 调用: 开场图
+    
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 欢迎回来！我是你的职业规划师：小哈哥。
+        - 这节课，我们将学习如何选择一个合适你的offer。
+        - 很多人可能会说：“我还能选？我能拿到一个offer就很不错了。”
+        - 其实不是只有多个offer的时候你才要选。哪怕现在你眼前只有一个offer，你也要思考它到底适不适合你，因为这是一个择业观的问题。
+        - 所以这节课和前面介绍的简历、面试课不太一样，它不是重在技巧，更多的是注重思维。
+        - 我也将和你分享我六年的工作经验和辅导过近千名学员后总结出来的心得和建议。
+
+
+    - 大纲:
+        标题: 学习目标
+        等级: 1   
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ac7de1c8/LlbUYMjU8JvhwAaQ0nuGb.JPG
+
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ac7de1c8/vB-3msb8Hwa4QlLUjvC9x.JPG
+       
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 我们先来看一下本节课的主要内容吧。
+
+    - 大纲:
+        标题: 课程大纲
+        等级: 1       
+       
+    - 图片:
+        地址: https://static.cleword.cn/uploads/ac7de1c8/z656MKLw-5zNBQ4HO3tYQ.JPG
+       
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 1️⃣ 在Part1 ，我会先跟你说明**offer选择的重要性**，预计学习时间5分钟。
+        - 2️⃣ 在Part2 ，你将学习到offer选择要**考虑哪些维度**，以及你最需要考虑的维度有哪些。预计学习时间10分钟。
+
+        - 在开始学习之前，先问一下你👇
+
+    - 问卷: 
+        类型: 简答
+        标题: 你在选择offer的时候，会考虑哪些因素呢？
+
+    - 发言:
+        谁: 小哈哥
+        说:
+        - 下面，我们先来学习Part1的内容：**为什么要慎重选择offer**。
+        
+    - 调用: 目录
