@@ -81,7 +81,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说: 
-        - 大家看看薪资的对比，3年后A的月薪只是13K多一点，而B的月薪是14K。
+        - 大家看看薪资的对比，第4年A的月薪只是13K多一点，而B的月薪是14K。
         - B的薪资已经超过了A，这只是刚开始的3年，之后会通过**滚雪球效应**差距越来越大。
     - 图片:
         地址: https://static.cleword.cn/uploads/ac7de1c8/WlVQwJuLwddY4jJoZN6cv.JPG
